@@ -54,7 +54,7 @@ This task enhanced my understanding of:
 - Structured security planning
 
 🔗 **LinkedIn Post:**  
-
+https://www.linkedin.com/posts/kaynat-naveed-8030a3399_csi619-cybersecurity-incidentresponse-activity-7407861868167434240-5_Mf?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGG5EsMB7NDcdn4Y5IKCbF9AdFiSmPl9Gdw
 ## 🔹 Author
 **KAYNAT**  
 CSI‑619 – Virtual University  
